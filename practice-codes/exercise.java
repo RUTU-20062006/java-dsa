@@ -139,6 +139,18 @@ import java.util.*;
 
 public class exercise{
     public static int calculatePower(int x, int n){
-        
+        int res = 1;
+        for(int i = 1; i<= n ; i++){
+            res = res * x;
+        }
+        return res;
+    }
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int x = sc.nextInt();
+        int n = sc.nextInt();
+        int result = calculatePower(x, n);
+        System.out.println(x + " to the power "+ n + " = "+ result); 
+        sc.close();
     }
 }
