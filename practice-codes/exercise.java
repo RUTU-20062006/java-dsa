@@ -137,20 +137,61 @@ import java.util.*;
 
 //x and n entered, find x^n
 
+// public class exercise{
+//     public static int calculatePower(int x, int n){
+//         int res = 1;
+//         for(int i = 1; i<= n ; i++){
+//             res = res * x;
+//         }
+//         return res;
+//     }
+//     public static void main(String[] args) {
+//         Scanner sc = new Scanner(System.in);
+//         int x = sc.nextInt();
+//         int n = sc.nextInt();
+//         int result = calculatePower(x, n);
+//         System.out.println(x + " to the power "+ n + " = "+ result); 
+//         sc.close();
+//     }
+// }
+
+//Find the GCD of two numbers
+// public class exercise{
+//     public static int findGcd(int a, int b){
+//         while(b!=0){
+//             int remainder = a % b ;
+//             a = b;
+//             b = remainder;
+//         }
+//         return a;
+//     }
+//     public static void main(String[] args) {
+//         Scanner sc = new Scanner(System.in);
+//         int a = sc.nextInt();
+//         int b = sc.nextInt();
+//         int gcd = findGcd(a, b);
+//         System.out.println("GCD: "+ gcd);
+//         sc.close();
+//     }
+// }
+
+//Fibonacci series sum
+
 public class exercise{
-    public static int calculatePower(int x, int n){
-        int res = 1;
-        for(int i = 1; i<= n ; i++){
-            res = res * x;
+    public static void seriesPrint(int n){
+        int a = 0;
+        int b = 1;
+        for(int i = 0; i< n ; i++){
+            System.out.println(a);
+            int next = a + b;
+            a = b;
+            b = next;
         }
-        return res;
     }
-    public static void main(String[] args) {
+    public static void main(String[] args){
         Scanner sc = new Scanner(System.in);
-        int x = sc.nextInt();
         int n = sc.nextInt();
-        int result = calculatePower(x, n);
-        System.out.println(x + " to the power "+ n + " = "+ result); 
+
         sc.close();
     }
 }
