@@ -185,31 +185,88 @@ import java.util.*;
 
 //Q7. Check sorted array: Check whether the given array is sorted in ascending order.
 
-public class arrays{
-    public static void main(String[] args) {
-        Scanner sc = new Scanner(System.in);
-        int size = sc.nextInt();
-        int[] array = new int[size];
-        for(int i=0; i<size; i++){
-            array[i]= sc.nextInt();
-        }
-        boolean isSorted = false;
-        for(int i=0; i<array.length-1; i++){
-            if(array[i]>array[i+1]){
-                isSorted = false;
-            }
-            else{
-                isSorted = true;
-            }
-        }
-        if(isSorted){
-            System.out.println("Array is sorted");
-        }
-    }
-}
+// public class arrays{
+//     public static void main(String[] args) {
+//         Scanner sc = new Scanner(System.in);
+//         int size = sc.nextInt();
+//         int[] array = new int[size];
+//         for(int i=0; i<size; i++){
+//             array[i]= sc.nextInt();
+//         }
+//         boolean isSorted = true;
+//         for(int i=0; i<array.length-1; i++){
+//             if(array[i]>array[i+1]){
+//                 isSorted = false;
+//             }
+//         }
+//         if(isSorted){
+//             System.out.println("Array is sorted");
+//         }
+//         else{
+//             System.out.println("Array is not sorted");
+//         }
+//     }
+// }
 
 //Q8. Find second largest: Find the second-largest distinct element in an array.
 
+// public class arrays{
+//     public static void main(String[] args) {
+//         Scanner sc = new Scanner(System.in);
+//         int size = sc.nextInt();
+//         int[] array = new int[size];
+//         System.out.println("Enter elemnets: ");
+//         for(int i =0 ; i<size; i++){
+//             array[i]=sc.nextInt();
+//         }
+//         int max = array[0];
+//         int secmax = Integer.MIN_VALUE;
+//         boolean found = false;
+//         for(int i =0 ; i< array.length; i++){
+//             if(array[i]>max){
+//                 secmax = max;
+//                 max = array[i];
+//                 found = true;
+//             }
+//             else 
+//             {
+//                 if(array[i]>secmax && array[i]<max){
+//                     secmax=array[i];
+//                     found = true;
+//                 }
+//             }
+
+//         }
+//         if(found){
+//             System.out.println("Second largest: " + secmax);
+//         }
+// else{
+//     System.out.println("No second largest element exists");
+// }
+// sc.close();
+//     }
+// }
+
 //Q9. Two Sum: Given an array and a target, find two different indexes whose values add up to the target.
+
+public class arrays{
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int[] array = new int[n];
+        for(int i =0; i<n ;i++){
+            array[i]=sc.nextInt();
+        }
+        System.out.println("Enter target : ");
+        int target = sc.nextInt();
+        for(int i =0, j=n-1 ;i!=j;i++,j--){
+            if(array[i]+array[j]==target){
+               System.out.println("2 indexes r :"+i+"&"+j);
+            }
+
+        }
+        sc.close();
+    }
+}
 
 //Q10. Contains Duplicate: Check whether any element appears at least twice.
