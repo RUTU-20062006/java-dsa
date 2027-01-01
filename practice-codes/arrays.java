@@ -249,24 +249,52 @@ import java.util.*;
 
 //Q9. Two Sum: Given an array and a target, find two different indexes whose values add up to the target.
 
+// public class arrays{
+//     public static void main(String[] args) {
+//         Scanner sc = new Scanner(System.in);
+//         int n = sc.nextInt();
+//         int[] array = new int[n];
+//         for(int i =0; i<n ;i++){
+//             array[i]=sc.nextInt();
+//         }
+//         System.out.println("Enter target : ");
+//         int target = sc.nextInt();
+//         for(int i =0;i<array.length;i++){
+//             for(int j  =i+1 ; j<n ;j++)
+//             if(array[i]+array[j]==target){
+//                System.out.println("2 indexes r :"+i+"&"+j);
+//             }
+//         }
+//         sc.close();
+//     }
+// }
+
+
+//Q10. Contains Duplicate: Check whether any element appears at least twice.
+
 public class arrays{
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         int n = sc.nextInt();
         int[] array = new int[n];
-        for(int i =0; i<n ;i++){
-            array[i]=sc.nextInt();
+        for(int i =0;i<n ;i++){
+            array[i] = sc.nextInt();
         }
-        System.out.println("Enter target : ");
-        int target = sc.nextInt();
-        for(int i =0, j=n-1 ;i!=j;i++,j--){
-            if(array[i]+array[j]==target){
-               System.out.println("2 indexes r :"+i+"&"+j);
+        boolean duplicatefound = false;
+        for(int i =0; i<array.length; i++){
+            for(int j =i+1 ; j<array.length; j++){
+                if(array[i]==array[j]){
+                   duplicatefound = true;
+                   break;
+                }
             }
-
+        }
+        if(duplicatefound){
+            System.out.println("Duplicate found"+ true);
+        }
+        else{
+            System.out.println("Duplicate found"+ false);
         }
         sc.close();
     }
 }
-
-//Q10. Contains Duplicate: Check whether any element appears at least twice.
